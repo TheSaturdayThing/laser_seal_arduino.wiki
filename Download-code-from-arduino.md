@@ -1,5 +1,9 @@
 https://forum.arduino.cc/t/downloading-existing-code/872624/12
 
+
+   avrdude -c arduino -p atmega328p -P COM3 -b 115200 -D -U flash:r:read_code.hex:i
+
+
 First, we’re going to do a dummy upload in the Arduino IDE in order to get it to help us generate the avrdude command used to read the program from the Arduino board:
 
 Plug your Arduino board that contains the program you want to read into your computer.
