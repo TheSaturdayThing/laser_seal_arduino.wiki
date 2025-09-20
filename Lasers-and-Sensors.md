@@ -2,7 +2,9 @@ There are 17 laser and sensor pairs arranged around the circumference of the sea
 
 ### Laser Circuit
 
-Each laser is a self-contained module powered by 5V DC.
+Each [laser](https://www.adafruit.com/product/1054) is a self-contained module powered by 5V DC.
+
+
 
 ![](https://cdn-shop.adafruit.com/970x728/1054-04.jpg)
 
