@@ -12,3 +12,10 @@ Each laser is a self-contained module powered by 5V DC.
 
 * When the photocell is illuminated by the laser, its resistance (R1) is low and has less of a voltage drop, so VOUT is high.
 * When the photocell is in shadow, its resistance increases and so does the voltage drop, so VOUT decreases.
+* Arduino digital inputs can have their internal pull-up resistor enabled
+* Since each photocell can have a range of R1 resistance values, a different R2 resistor needed to be chosen for each sensor so that
+  * Illuminated cell's  VOUT was 3 to 5 volts, read as a logic high by the Arduino digital input 
+  * Shadowed cell's VOUT was 0 to 1.5 volts, read as a logic low by the Arduino digital input
+
+
+
