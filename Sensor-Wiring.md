@@ -1,9 +1,9 @@
-Sensor wiring conists of
-- A 16 conductor ribbon cable
-- A single white wire for 17th sensor
-- A single black wire for the Arduino ground reference
+Sensor wiring consists of
+- A 16 conductor ribbon cable running to the Arduino Mega header's digital inputs
+- A single white wire from the 17th sensor running to a header input on the Mega
+- A single black wire to provide the Arduino with a ground reference
 
-|Ribbon Cable|Sensor Number|Arduino Pin|
+|Ribbon Cable|Sensor Number|Header Pin|
 |:----------:|:-----------:|:---------:|
 | 1 | x | x |
 | 2 | x | x |
@@ -21,4 +21,5 @@ Sensor wiring conists of
 | 14 | x | x |
 | 15 | x | x |
 | 16 | x | x |
-| 17 | x | x |
+| White | x | x |
+| Black | x | x |
