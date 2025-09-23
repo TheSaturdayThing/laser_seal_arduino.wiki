@@ -1,10 +1,11 @@
 There are 17 laser and sensor pairs arranged around the circumference of the seal.
 
+<img width="721" height="719" alt="MIT_Seal" src="https://github.com/user-attachments/assets/16418cfe-bfd0-4990-90cb-0766e3592b92" />
+
+
 ### Laser Circuit
 
 Each [laser](https://www.adafruit.com/product/1054) is a self-contained module powered by 5V DC.
-
-
 
 ![](https://cdn-shop.adafruit.com/970x728/1054-04.jpg)
 
