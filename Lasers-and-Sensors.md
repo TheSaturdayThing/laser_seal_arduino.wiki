@@ -1,4 +1,5 @@
-There are 17 laser and sensor pairs arranged around the circumference of the seal.
+There are 17 laser and sensor pairs arranged around the circumference of the seal.  
+(Labeled '00' to '16')
 
 <img width="721" height="719" alt="MIT_Seal" src="https://github.com/user-attachments/assets/3c3b7df6-3c12-453e-a73e-bda23b50d705" />
 
