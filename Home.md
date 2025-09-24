@@ -13,4 +13,12 @@ TO DO:
 * Where does the single black wire go- Arduino Mega Ground
 * Where does the single white wire go- 17th sensors
 * Where do the two wires with double pins connect to- Power and Ground for fog machine
+* Replace/re-glue broken plywood parts.
+* Redo broken or impractical wiring
+* Align acrylic with lasers
+* Align lasers with photosensors
+* Build laser pointer for testing
+* Measure low and high voltages from photosensors
+* Labels and schematics
+
 
