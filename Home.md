@@ -12,7 +12,7 @@ TO DO:
 * What are the two ribbon cables connected to- (a) Arduino Mega Header (b) Fog machine
 * Where does the single black wire go- Arduino Mega Ground
 * Where does the single white wire go- 17th sensors
-* Where do the two wires with double pins connect to- Power and Ground for fog machine
+* Where do the two wires with double pins connect to- Power and Ground for fog machine; see Ed **_(must insulate so no shorting !!)_**
 * Replace/re-glue broken plywood parts.
 * Redo broken or impractical wiring
 * Align acrylic with lasers
