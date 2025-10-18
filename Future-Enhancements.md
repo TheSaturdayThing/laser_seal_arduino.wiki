@@ -1,0 +1,32 @@
+### Power
+* Separate power rails
+  * Lasers
+  * Sensors
+  * Edge lighting
+  * Arduino
+  * Speakers
+* Separate control of power for on/off/standby
+* Power Arduino from regulated +5V input to free up USB port for programming and serial console
+
+### Sensors
+* Use analog inputs to read sensors
+  * On/off threshold for each photosensor can be set in software instead of using resistors to set digital voltage levels
+  * Simplifies wiring of sensors
+  * Analog muxes can allow expansion beyond Arduino limit of 6 input pins (A0-A5)
+* MEMA control to align laser and sensor
+* Automatic scan of sensor reading to set thresholds (at each power-on or store settings in non-volatile memory)
+* Use steered laser source instead of discrete emitters
+  * Would this work with smoke as trigger source?
+* Use camera for object detection to play notes
+  * Still have lasers for appearance
+  * Sensors could be passive targets (ambient lit) or active emitters (visible LED or IR for dark conditions)
+
+### Logic
+* Is Arduino still the right choice for logic?
+* Expose USB port for programming
+* Add digital display and buttons for interactive control
+  * Test mode
+  * Programming mode
+  * Lighting effects/features
+  * Sound selection (different MIDI libraries; animal noises)
+* Use I2C/SPI cables to allow distribution of devices within chassis
