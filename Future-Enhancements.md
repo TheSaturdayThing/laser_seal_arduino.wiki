@@ -14,7 +14,7 @@
   * Simplifies wiring of sensors
   * Analog muxes can allow expansion beyond Arduino limit of 6 input pins (A0-A5)
 * MEMS control to align laser and sensor
-* Automatic scan of sensor reading to set thresholds (at each power-on or store settings in non-volatile memory)
+* Automatic scan of sensor voltage levels to set thresholds (at each power-on or store settings in non-volatile memory)
 * Use steered laser source instead of discrete emitters
   * Would this work with smoke as trigger source?
 * Use camera for object detection to play notes
@@ -23,7 +23,7 @@
 
 ### Logic
 * Is Arduino still the right choice for logic?
-* Expose USB port for programming
+* Expose USB port for programming and debug
 * Add digital display and buttons for interactive control
   * Test mode
   * Programming mode
