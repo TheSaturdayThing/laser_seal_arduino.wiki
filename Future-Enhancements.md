@@ -3,17 +3,17 @@
   * Lasers
   * Sensors
   * Edge lighting
-  * Arduino
+  * Arduino/MIDI
   * Speakers
 * Separate control of power for on/off/standby
 * Power Arduino from regulated +5V input to free up USB port for programming and serial console
 
 ### Sensors
-* Use analog inputs to read sensors
+* Use analog inputs instead of digital to read sensors
   * On/off threshold for each photosensor can be set in software instead of using resistors to set digital voltage levels
   * Simplifies wiring of sensors
   * Analog muxes can allow expansion beyond Arduino limit of 6 input pins (A0-A5)
-* MEMA control to align laser and sensor
+* MEMS control to align laser and sensor
 * Automatic scan of sensor reading to set thresholds (at each power-on or store settings in non-volatile memory)
 * Use steered laser source instead of discrete emitters
   * Would this work with smoke as trigger source?
