@@ -7,6 +7,9 @@
   * Speakers
 * Separate control of power for on/off/standby
 * Power Arduino from regulated +5V input to free up USB port for programming and serial console
+  * USB: 5V @ 0.5 amps
+  * Barrel jack: 6V-12V @1 amps
+  * Greater range for Uno [R4](https://docs.arduino.cc/tutorials/uno-r4-minima/cheat-sheet/) vs [R3](https://docs.arduino.cc/learn/electronics/power-pins/)
 
 ### Sensors
 * Use analog inputs instead of digital to read sensors
