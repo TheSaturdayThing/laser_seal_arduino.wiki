@@ -30,3 +30,4 @@
   * Lighting effects/features
   * Sound selection (different MIDI libraries; animal noises)
 * Use I2C/SPI cables to allow distribution of devices within chassis
+* Store settings in Arduino EEPROM (EEPROM is limited in size (1024 bytes on an Uno) and write endurance (around 100,000 write cycles))
