@@ -12,5 +12,5 @@
 # Board Addresses
 | Device | HW Address | SW Address |
 |--------|------------|------------|
-| Modulino Knob | 0x3A | 0x76 | 
 | LCD 2004 | 0x27 | -- |
+| Modulino Knob | 0x3A | 0x76 | 
