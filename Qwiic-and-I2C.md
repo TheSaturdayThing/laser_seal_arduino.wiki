@@ -3,7 +3,7 @@
 |--------|------------|----------------|--------------|
 | [Nav Switch](https://docs.sparkfun.com/SparkFun_Qwiic_Navigation_Switch) | 0x20 | -- | 2.2K |
 | [Modulino Knob](https://docs.arduino.cc/hardware/modulino-knob) | 0x3A | 0x76 | None |
-| [OLED Display](https://www.sparkfun.com/zio-qwiic-oled-display-1-5inch-128x128.html) | 0x78 | -- | 4.7K | 
+| [OLED Display](https://www.sparkfun.com/zio-qwiic-oled-display-1-5inch-128x128.html) | 0x3C | -- | 4.7K | 
 
 # Wiring for 3.3v Qwiic expansion boards
 
