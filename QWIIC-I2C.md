@@ -1,9 +1,9 @@
 # Board Addresses
-| Device | HW Address | SW Set Address |
-|--------|------------|----------------|
-| [Nav Switch](https://docs.sparkfun.com/SparkFun_Qwiic_Navigation_Switch) | 0x20 | -- |
-| [LCD 2004](http://wiki.sunfounder.cc/index.php?title=I2C_LCD2004) | 0x27 | -- |
-| [Modulino Knob](https://docs.arduino.cc/hardware/modulino-knob) | 0x3A | 0x76 |
+| Device | HW Address | SW Set Address | I2C pull-ups |
+|--------|------------|----------------|--------------|
+| [Nav Switch](https://docs.sparkfun.com/SparkFun_Qwiic_Navigation_Switch) | 0x20 | -- | 2.2K |
+| [LCD 2004](http://wiki.sunfounder.cc/index.php?title=I2C_LCD2004) | 0x27 | -- | ?? |
+| [Modulino Knob](https://docs.arduino.cc/hardware/modulino-knob) | 0x3A | 0x76 | None |
 
 # Wiring for I2C expansion boards
 
