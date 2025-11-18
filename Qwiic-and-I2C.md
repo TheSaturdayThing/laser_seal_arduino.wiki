@@ -1,8 +1,3 @@
-# 5.0 volt I2C Board Addresses
-| Device | HW Address | SW Set Address | I2C pull-ups |
-|--------|------------|----------------|--------------|
-| [LCD 2004](http://wiki.sunfounder.cc/index.php?title=I2C_LCD2004) | 0x27 | -- | ?? |
-
 # 3.3 volt Qwiic Board Addresses
 | Device | HW Address | SW Set Address | I2C pull-ups |
 |--------|------------|----------------|--------------|
@@ -14,6 +9,10 @@
 
 <img src="https://m.media-amazon.com/images/I/71TV3AiTtXL._AC_SL1500_.jpg" alt="I2C" style="width:25%; height:auto;">
 
+# 5.0 volt I2C Board Addresses
+| Device | HW Address | SW Set Address | I2C pull-ups |
+|--------|------------|----------------|--------------|
+| [LCD 2004](http://wiki.sunfounder.cc/index.php?title=I2C_LCD2004) | 0x27 | -- | ?? |
 
 # 5v I2C Display backpack
 
