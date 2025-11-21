@@ -24,5 +24,6 @@ TO DO:
 * Measure low and high voltages from photosensors
 * Labels and schematics
 * How is acrylic edge lighting powered and controlled?
-
+* [OLD v4-1-11](https://learn.sparkfun.com/tutorials/mp3-player-shield-hookup) version of MP3 Shield
+* [NEW v15](https://learn.sparkfun.com/tutorials/mp3-player-shield-hookup-guide-v15) version of MP3 Shield
 
