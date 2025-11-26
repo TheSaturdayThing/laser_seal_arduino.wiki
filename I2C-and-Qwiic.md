@@ -10,7 +10,9 @@ The voltage used depends on the requirements of the peripheral device (usually 5
 
 On the Arduino Uno R3, the I2C SDA and SCL pins are open-drain with depopulated 5.1K pull-ups to +5 volts.  
 
-[add more explanation of issues with SDA/SCL logic voltages]
+To convert an Uno's 5v I2C bus to 3V (and provide bus pull-ups), we can use the
+- Adafruit 5v to 3v [level shifter](https://www.adafruit.com/product/5637)
+- Sparkfun Qwiic Expansion [Shield](https://www.sparkfun.com/sparkfun-qwiic-shield-for-arduino.html)
 
 # 3.3 volt Qwiic Board Addresses
 | Device | HW Address | SW Set Address | I2C pull-ups |
@@ -22,6 +24,12 @@ On the Arduino Uno R3, the I2C SDA and SCL pins are open-drain with depopulated 
 # Wiring for 3.3v Qwiic expansion boards
 
 <img src="https://m.media-amazon.com/images/I/71TV3AiTtXL._AC_SL1500_.jpg" alt="I2C" style="width:25%; height:auto;">
+
+# Wiring for 5v I2C expansion boards
+
+To convert the Qwiic 3v I2C bus for use with 5V devices (and provide bus pull-ups), we can use the
+
+- Adafruit 3v to 5v [level booster](https://www.adafruit.com/product/5649)
 
 # 5.0 volt I2C Board Addresses
 | Device | HW Address | SW Set Address | I2C pull-ups |
