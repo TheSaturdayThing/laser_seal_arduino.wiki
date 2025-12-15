@@ -4,7 +4,8 @@ The VS1053B chip provides a special DC reference voltage output. The chip genera
 
 In spite of the "G" in it's name, GBUF is not ground - in the pin descriptions, section 3 of the [datasheet](https://github.com/TheSaturdayThing/laser_seal_arduino/blob/master/docs/vs10XXan_output.pdf) specifically warns us "Common buffer for headphones, do NOT connect to ground!"
 
-See schematic 
+See [schematic](https://github.com/TheSaturdayThing/laser_seal_arduino/blob/master/docs/MIDI%20Music%20Shield-v13.pdf)
+
 See https://learn.sparkfun.com/tutorials/mp3-player-shield-hookup-guide-v15#getting-audio-out
 
 
