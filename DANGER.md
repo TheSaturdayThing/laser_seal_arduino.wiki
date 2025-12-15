@@ -1,0 +1,10 @@
+With the SparkFun MP3 Player Shield [DEV-12660](https://www.sparkfun.com/sparkfun-mp3-player-shield.html)
+there is a risk of audio connections shorting to ground!
+
+The VS1053B chip provides a special DC reference voltage output. The chip generates the "GBUF" output, held at 1.25 VDC, to be tied to the sleeve of the headphone connection. When the player is quiet, the output and the reference are both 1.25 V, so no current flows. When signal is present, it's the potential difference between the output and GBUF that makes current flow, making the drivers in the headphones move, creating sound.
+
+In spite of the "G" in it's name, GBUF is not ground - in the pin descriptions, the datasheet specifically warns us "Common buffer for headphones, do NOT connect to ground!"
+
+See https://learn.sparkfun.com/tutorials/mp3-player-shield-hookup-guide-v15#getting-audio-out
+
+
