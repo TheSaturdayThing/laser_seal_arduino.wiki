@@ -23,3 +23,5 @@ You must use DC-blocking capacitors (e.g., 10µF electrolytic) on the LEFT and R
 See [schematic](https://github.com/TheSaturdayThing/laser_seal_arduino/blob/master/docs/MIDI%20Music%20Shield-v13.pdf)
 
 See https://learn.sparkfun.com/tutorials/mp3-player-shield-hookup-guide-v15#getting-audio-out
+
+A monophonic amplifier that is designed to work with floating input signal is the https://www.sparkfun.com/sparkfun-mono-audio-amp-breakout-tpa2005d1.html
