@@ -25,3 +25,6 @@ See [schematic](https://github.com/TheSaturdayThing/laser_seal_arduino/blob/mast
 See https://learn.sparkfun.com/tutorials/mp3-player-shield-hookup-guide-v15#getting-audio-out
 
 A monophonic amplifier that is designed to work with floating input signal is the https://www.sparkfun.com/sparkfun-mono-audio-amp-breakout-tpa2005d1.html
+
+An alternative MP3 shield that has a different "ground safe" output stage: https://learn.adafruit.com/adafruit-music-maker-shield-vs1053-mp3-wav-wave-ogg-vorbis-player
+
