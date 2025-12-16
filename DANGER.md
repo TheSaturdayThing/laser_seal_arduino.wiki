@@ -28,3 +28,4 @@ A monophonic amplifier that is designed to work with floating input signal is th
 
 An alternative MIDI/MP3 shield with stereo audio out that has proper audio filter caps and ground reference so it can be safely connected directly to headphones, a stereo system or other powered speakers: https://www.adafruit.com/product/1788
 
+The differential input amplifier is also available separately: https://www.adafruit.com/product/1552
