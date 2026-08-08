@@ -1,7 +1,7 @@
 16-conductor ribbon cable
 driving 31 LEDs
 
-1. 4x Green
+1. 4x Green (red mark)
 2. 4x Red
 3. 3x Red
 4. 4x Blue
@@ -16,4 +16,4 @@ driving 31 LEDs
 13. none
 14. none
 15. none
-16. Ground (red mark)
+16. Ground
