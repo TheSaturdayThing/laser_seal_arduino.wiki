@@ -17,4 +17,4 @@
 ### Power Busses
 * +5V for lasers: semi-circle pair of welding rods around top half of seal
 * +5V for sensors: semi-circle pair of welding rods around lower half of seal
-* GND for leds: conductor 16 of ribbon cable wrapped around the circle of acrylic
+* GND for LEDs: conductor 16 of ribbon cable wrapped around the circle of acrylic
